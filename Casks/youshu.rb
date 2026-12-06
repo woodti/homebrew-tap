@@ -1,6 +1,6 @@
 cask "youshu" do
   version "0.1.0"
-  sha256 "1f69614ab8d0765767551f7034c849dbdab7a90e92c967566bdf0ca89eb472d7"
+  sha256 "abeeb829d3affc23648e99215a4e5b4bf905cc9bd1caf97566e616b61ba3547d"
 
   url "https://github.com/woodti/youshu/releases/download/v#{version}/Youshu-#{version}-arm64.dmg"
   name "Youshu"
