@@ -28,17 +28,13 @@ brew install piko-cli
 
 Pick one: both install a `piko` command.
 
-Piko isn't notarized yet, so it can't go into the official Homebrew cask repository. After installing the cask, allow it once, or macOS blocks the app and the `piko` command:
+The app is signed with a Developer ID and notarized by Apple, so it opens without any extra step.
 
-```sh
-xattr -dr com.apple.quarantine /Applications/Piko.app
-```
-
-The `piko-cli` formula is built on your Mac and needs no extra step.
+The `piko-cli` formula is built on your Mac.
 
 ### Updating Piko (maintainers)
 
-In the Piko repo, after tagging `vX.Y.Z` and building the DMG:
+In the Piko repo, after tagging `vX.Y.Z` and building the notarized DMG (`NOTARIZE=1 ./scripts/build-app.sh`):
 
 ```sh
 ./scripts/update-tap.sh          # rewrites version, sha256 and revision here

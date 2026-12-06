@@ -26,12 +26,6 @@ cask "piko" do
   ]
 
   caveats <<~EOS
-    Piko is not notarized by Apple yet, so macOS blocks the app and the
-    `piko` command until you allow them. Either run:
-      xattr -dr com.apple.quarantine #{appdir}/Piko.app
-    or open Piko once and click "Open Anyway" in
-    System Settings → Privacy & Security.
-
     The `piko` command is installed too. Connect an agent with:
       claude mcp add piko -- piko mcp
   EOS
