@@ -1,6 +1,6 @@
 cask "piko" do
-  version "0.4.0"
-  sha256 "e4dfb8591efee2166aa5051eee90436cbd3d899ba6fc72254b50c238a5aa19b0"
+  version "0.4.1"
+  sha256 "0253f2843298adc990fde448565d1ce1fdc3f812b2b37d0ae0237ef00d342d34"
 
   url "https://github.com/woodti/piko/releases/download/v#{version}/Piko-#{version}-arm64.dmg"
   name "Piko"
