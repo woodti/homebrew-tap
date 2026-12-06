@@ -1,8 +1,8 @@
 cask "piko" do
-  version "0.3.0"
-  sha256 "460297fe1e0cb12bac6f822f1499e89b14528aca0879d087702a8e148ccddb24"
+  version "0.4.0"
+  sha256 "e4dfb8591efee2166aa5051eee90436cbd3d899ba6fc72254b50c238a5aa19b0"
 
-  url "https://github.com/woodti/piko/releases/download/v#{version}/Piko-#{version}-arm64.zip"
+  url "https://github.com/woodti/piko/releases/download/v#{version}/Piko-#{version}-arm64.dmg"
   name "Piko"
   name "派格"
   desc "Local-first AI spreadsheet-database with a CLI and MCP server"

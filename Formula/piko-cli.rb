@@ -2,8 +2,8 @@ class PikoCli < Formula
   desc "CLI and MCP server for Piko, the local-first AI spreadsheet-database"
   homepage "https://github.com/woodti/piko"
   url "https://github.com/woodti/piko.git",
-      tag:      "v0.3.0",
-      revision: "e122d083f5019431665f6fe2a4888acf999b030d"
+      tag:      "v0.4.0",
+      revision: "77e4ca93bebb653fe8a962da5ddc9ff94410e72d"
   license "MIT"
   head "https://github.com/woodti/piko.git", branch: "main"
 
