@@ -1,6 +1,6 @@
 cask "noda" do
-  version "0.1.0"
-  sha256 "f3ad34486a44626d091586ff7ac69708495b63834d1eac94e6002910877502a1"
+  version "0.1.1"
+  sha256 "ebb1992ae3f9a7f38806d71bed8cbb014b3177cc51e6d969ee1f1e204022dc36"
 
   url "https://github.com/woodti/noda/releases/download/v#{version}/Noda-#{version}-arm64.dmg"
   name "Noda"
@@ -16,7 +16,7 @@ cask "noda" do
   depends_on arch: :arm64
   depends_on macos: ">= :tahoe"
 
-  app "诺达画板.app"
+  app "Noda.app"
 
   zap trash: [
     "~/Library/Caches/app.noda.mac",
