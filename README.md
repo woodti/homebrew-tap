@@ -8,3 +8,21 @@ brew install --cask quotabar
 ```
 
 QuotaBar is a native macOS menu bar monitor for Codex and Claude Code usage.
+
+## Noda · 诺达画板
+
+[Noda](https://github.com/woodti/noda) is a pure Swift, local-first, AI-native infinite whiteboard & diagramming app for macOS 26+.
+
+```sh
+brew install --cask noda
+```
+
+### Updating Noda (maintainers)
+
+In the Noda repo, after building and notarizing the DMG (`NOTARIZE=1 NOTARY_PROFILE=<profile> VERSION=X.Y.Z ./scripts/build-dmg.sh`):
+
+```sh
+VERSION=X.Y.Z ./scripts/update-tap.sh
+```
+
+Then commit and push this repo.
