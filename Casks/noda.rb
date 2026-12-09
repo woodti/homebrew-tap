@@ -1,6 +1,6 @@
 cask "noda" do
-  version "0.1.2"
-  sha256 "c301c9698886d55c54b3b11ecd2a48f4ed75286c451092969d6f169d47724e49"
+  version "0.1.3"
+  sha256 "7d79bd0b4758c626cb8d56ba5905ec97bc1ec2a310ac09c45bfae4ba14cbce46"
 
   url "https://github.com/woodti/noda/releases/download/v#{version}/Noda-#{version}-arm64.dmg"
   name "Noda"
