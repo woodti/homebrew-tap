@@ -1,6 +1,6 @@
 cask "whisk" do
-  version "0.1.2"
-  sha256 "e0a7ebdd06cbc90e1ebacf144631f9178a20cc71f42c55bf44867f6bba74fb8e"
+  version "0.1.3"
+  sha256 "40f3d80f194e9473cca541be02ad815a49361805d0254294b0d91933da4c2390"
 
   url "https://github.com/woodti/whisk/releases/download/v#{version}/Whisk-#{version}-arm64.dmg"
   name "Whisk"
