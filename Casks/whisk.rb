@@ -4,7 +4,7 @@ cask "whisk" do
 
   url "https://github.com/woodti/whisk/releases/download/v#{version}/Whisk-#{version}-arm64.dmg"
   name "Whisk"
-  name "轻扫"
+  name "轻扫清理"
   desc "Open-source native Mac cleaner that explains what is safe to delete with AI"
   homepage "https://woodui.com/whisk/"
 
