@@ -1,11 +1,11 @@
 cask "noda" do
-  version "0.1.8"
-  sha256 "07878d46e16a086a44a268ff501e0a5967f61e361fe6895cd26a511ad691e838"
+  version "0.2.0"
+  sha256 "24c41aeef2a2b343d09047cdefb86aa205e8e838665a8213c6e8e0c01de1cafb"
 
   url "https://github.com/woodti/noda/releases/download/v#{version}/Noda-#{version}-arm64.dmg"
   name "Noda"
   name "诺达画板"
-  desc "Pure Swift local-first AI whiteboard & diagramming app for macOS"
+  desc "Native macOS whiteboard & diagramming app with CLI for Claude Code and Codex"
   homepage "https://github.com/woodti/noda"
 
   livecheck do
@@ -17,6 +17,7 @@ cask "noda" do
   depends_on macos: ">= :tahoe"
 
   app "Noda.app"
+  binary "#{appdir}/Noda.app/Contents/Helpers/noda"
 
   zap trash: [
     "~/Library/Caches/app.noda.mac",
