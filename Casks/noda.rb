@@ -5,7 +5,7 @@ cask "noda" do
   url "https://github.com/woodti/noda/releases/download/v#{version}/Noda-#{version}-arm64.dmg"
   name "Noda"
   name "诺达画板"
-  desc "Native macOS whiteboard & diagramming app with CLI for Claude Code and Codex"
+  desc "Native whiteboard and diagramming app with CLI for Claude Code and Codex"
   homepage "https://github.com/woodti/noda"
 
   livecheck do
