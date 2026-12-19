@@ -26,3 +26,11 @@ VERSION=X.Y.Z ./scripts/update-tap.sh
 ```
 
 Then commit and push this repo.
+
+## Jiffy · 吉菲动图
+
+[Jiffy](https://woodui.com/jiffy/) turns a piece of your screen into a small, sharp GIF. Free, no watermark, no time limit. Requires macOS 26+.
+
+```sh
+brew install --cask woodti/tap/jiffy
+```
