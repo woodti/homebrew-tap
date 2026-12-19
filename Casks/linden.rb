@@ -1,6 +1,6 @@
 cask "linden" do
-  version "0.5.0"
-  sha256 "7ba0f6ef60f3554b3819b368f6fdc500ed79892d3f9e2a1b465fd53dd7bb1235"
+  version "0.6.0"
+  sha256 "b207b6d8b58752a365cb826d0b84fff9493948dc26dcf3e5edaa8fb89646914c"
 
   url "https://github.com/woodti/linden/releases/download/v#{version}/Linden-#{version}-arm64.dmg"
   name "Linden"
