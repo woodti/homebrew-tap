@@ -44,3 +44,5 @@ brew install --cask woodti/tap/linden
 ```
 
 Use **Linden → Check for Updates** to update an existing installation.
+
+If Homebrew asks you to trust the cask, review [the definition](Casks/linden.rb), run `brew trust --cask woodti/tap/linden` and retry the install command.
