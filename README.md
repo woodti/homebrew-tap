@@ -34,3 +34,13 @@ Then commit and push this repo.
 ```sh
 brew install --cask woodti/tap/jiffy
 ```
+
+## Linden · 林登思维导图
+
+[Linden](https://woodui.com/linden/) is a free, open-source mind mapping app for Apple silicon Macs running macOS 26 or later. It supports English and Simplified Chinese.
+
+```sh
+brew install --cask woodti/tap/linden
+```
+
+Use **Linden → Check for Updates** to update an existing installation.
