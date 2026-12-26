@@ -1,13 +1,18 @@
 # woodti Homebrew Tap
 
-Install QuotaBar on Apple Silicon Macs:
+## TokenDiary · Token 日记
+
+[TokenDiary](https://github.com/woodti/TokenDiary) tracks how many tokens you use in Claude Code, Codex, Antigravity and OpenCode, and how much quota is left. Requires macOS 26+ on Apple silicon.
 
 ```sh
-brew tap woodti/tap
-brew install --cask quotabar
+brew install --cask woodti/tap/tokendiary
 ```
 
-QuotaBar is a native macOS menu bar monitor for Codex and Claude Code usage.
+TokenDiary replaces QuotaBar. On macOS 13 to 15 you can still install the last QuotaBar release:
+
+```sh
+brew install --cask woodti/tap/quotabar
+```
 
 ## Noda · 诺达画板
 
