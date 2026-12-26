@@ -1,6 +1,6 @@
 cask "tokendiary" do
-  version "1.0.0"
-  sha256 "1e789d7fb02c40377475d159285b0476edc85b5607ce42868712f4826e962d98"
+  version "1.0.1"
+  sha256 "8ebe512a005c2ece5ebe4213d0dd31a7aa6a5de963f97b11006fc9bd8cd9ca66"
 
   url "https://github.com/woodti/TokenDiary/releases/download/v#{version}/TokenDiary-#{version}-arm64.dmg"
   name "TokenDiary"
@@ -13,6 +13,7 @@ cask "tokendiary" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
