@@ -1,6 +1,6 @@
 cask "noda" do
-  version "0.2.3"
-  sha256 "8b81be133f671e45f0438ad9d481960d2c5d22a1ffcfee8a63bd36e15dae40ed"
+  version "0.2.4"
+  sha256 "7485ed0862475c8942191b7ec59c2afba351d956afaf6f18f0338672d5d71a3f"
 
   url "https://github.com/woodti/noda/releases/download/v#{version}/Noda-#{version}-arm64.dmg"
   name "Noda"
@@ -13,6 +13,7 @@ cask "noda" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: ">= :tahoe"
 
