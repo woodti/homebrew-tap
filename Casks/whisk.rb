@@ -1,6 +1,6 @@
 cask "whisk" do
-  version "0.1.12"
-  sha256 "76579493201e614272085109ef87c4b59fc9a1641eedcde51b22d646a06de35f"
+  version "0.1.13"
+  sha256 "f9c72102baa5e957e89cc4c845e07bafb91fd1f0f9ffbefd3ba92c13406b8052"
 
   url "https://github.com/woodti/whisk/releases/download/v#{version}/Whisk-#{version}-arm64.dmg"
   name "Whisk"
@@ -13,6 +13,7 @@ cask "whisk" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
