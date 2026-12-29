@@ -1,6 +1,6 @@
 cask "jiffy" do
-  version "0.1.0"
-  sha256 "25f5f67aa0dce58831e6c20552c0e653c5342d6cead7b7d572dcf83fca649d79"
+  version "0.2.0"
+  sha256 "a555ee627d30bfd67f55acd884d176d9339eba68cbbc0befac9be10d9a788592"
 
   url "https://github.com/woodti/jiffy/releases/download/v#{version}/Jiffy-#{version}-arm64.dmg"
   name "Jiffy"
@@ -13,6 +13,7 @@ cask "jiffy" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
