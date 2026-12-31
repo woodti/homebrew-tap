@@ -61,3 +61,11 @@ The app includes a [Swift CLI](https://github.com/woodti/linden/blob/main/docs/C
 ```sh
 brew install --cask woodti/tap/berth
 ```
+
+## Shelf · 图床管家
+
+[Shelf](https://github.com/woodti/shelf) is a pure Swift, Liquid Glass Aliyun OSS image manager built for Markdown writing and web image workflows, with built-in CLI (`shelf`) and MCP server. Requires macOS 26+ on Apple silicon.
+
+```sh
+brew install --cask woodti/tap/shelf
+```
